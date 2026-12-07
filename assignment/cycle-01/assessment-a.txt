@@ -37,3 +37,34 @@ arguments are the ones where when executing the funtion u pass in some values to
 10. What is the difference between print() and return?
 :- "print()" it is inbuilt funtion where you can display info on the output
 "return" it is mostly used funtions to return a certain value restricting people to retune only certain values which is useful in devlopement when u ask the junior devs to bring output to company standards
+
+REASSESSEMENT:
+1. Python execution
+:- Python source code:- high level language and human readablr one which is mentioned in .py
+Python bytecode:- low-level programming instructions which is in .pyc format
+machine code:- binary specific instructions only the CPU can understand
+
+2. Dynamic typing
+What will happen when you execute this?
+it executes line by line which is assigned recent will be the one which will be displayed on the output
+
+3. Q3. Floor division
+Predict the output:
+3
+-4(negative infinity rounding)
+3.75
+
+4. Loops 
+while True:
+    password = input("Enter the secret password: ")
+    if password == "open_sesame":
+        print("Access granted!")
+        break
+ yes it can as u can see with just a condition when it is true it can stop executing
+
+5. 
+a = first() -> when this executes print statment is executed and show the message
+b = second() -> the variable holds the funtion return types value
+
+print(a) -> a variable default return type is none
+print(b) -> here the variables values is printed or executed
