@@ -1,0 +1,39 @@
+1. 	What is the difference between interpreted and compiled languages?
+:- python is a interpreted language bcz it reads the code line by line using python virtual machine which turns the code to byte code the into machine instructions so that CPU can understand the code 
+as well as compiled language which compiles the entire src code and the converts it into platform independent byte code to understand the code
+
+2. 	What is dynamic typing in Python?
+:- python does not requrire intializing the data types before using one, as it can understand the data type based on the assingned value on a variable or in type() function
+
+3. 	What is the difference between int, float, str and bool?
+:- int - intger data type which holds in numbers with base 10, u can perform mathematical operations
+float - it hold decimal values, u can perform mathematical operations
+str - string is datatype where any character enclosed in quotes, basically covery information
+bool - this datatype has two values either true or false
+
+4. 	What is the difference between = and ==?
+:- "=" is a called an assingnment operator, where us designate value to a variable
+"==" is a type of comparison operator where u can compare two different values from the same data type is they are equal or not, u will get bool as the response.
+
+5. 	What is the difference between / and //?
+:- "/" division operator where u will get the result value in decimal points
+"//" floor division where u will get the result value in whole number
+
+6. What does the input() function return by default?
+:- "string"
+
+7. 	Explain the difference between break and continue.
+:- "break" - it is a keyword where u can stop a looping condition once the condition is satisfied
+"continue" - it a keyword where it skips it to next iteration of the iterable loop
+
+8. What is the difference between while and for loops?
+:- while loops use incrementing operators inside the loop
+for loops use is simple and use iterators on its condition itself
+
+9. Explain the difference between parameters and arguments.
+:- parameters are ones intialized on the funtion definition
+arguments are the ones where when executing the funtion u pass in some values to execute them
+
+10. What is the difference between print() and return?
+:- "print()" it is inbuilt funtion where you can display info on the output
+"return" it is mostly used funtions to return a certain value restricting people to retune only certain values which is useful in devlopement when u ask the junior devs to bring output to company standards
