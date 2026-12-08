@@ -1,0 +1,58 @@
+Assessment B – Predict the output
+
+1. x = 10
+y = 3
+
+print(x // y)
+print(x % y)
+print(x ** y)
+
+o/p:
+3.33
+1
+1000
+
+floor division one where numbers are divided and the obtained quotient has decimal values
+Modulo makes sure it return remainder when divided 
+Exponentiation here given number is calculated to the power of 3
+
+2. x = 5
+
+if x > 10:
+    print("A")
+elif x > 3:
+    print("B")
+else:
+    print("C")
+
+o/p:
+B
+
+3. for i in range(1, 6):
+    if i == 3:
+        continue
+    print(i)
+
+:- When i becomes 3, the for loop skips the current iteration to next bcz there is condition when "i==3" the block has "continue" keyword
+which mean number 3 is skipped in the iteration
+
+4. def calculate(a, b):
+    result = a + b
+    print(result)
+
+value = calculate(10, 20)
+
+print(value)
+
+:- On the line "value = calculate(10, 20)" the function is called and it prints the value.
+On the line "print(value)" value stores nothing as the function is just called so value variables default value will be none
+
+5. number = 1
+
+while number < 10:
+    number *= 2
+
+print(number)
+
+o/p:
+16
