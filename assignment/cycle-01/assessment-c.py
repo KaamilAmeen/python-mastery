@@ -14,15 +14,19 @@
 # elec_consumption = int(input("Enter electricity consumption units: "))
 
 
-# def Electricity_bill_calculator(elec_consumption):
+# def Electricity_bill_calculator(units):
 #     amount = 0
 
-#     if (elec_consumption <= 100):
-#         amount = elec_consumption * 3
-#     elif (elec_consumption <= 250):
-#         amount = elec_consumption * 5
-#     else:
-#         amount = elec_consumption * 7.5
+#     if units > 250:
+#         amount += (units - 250) * 7.5
+#         units = 250
+
+#     if units > 100:
+#         amount += (units - 100) * 5
+#         units = 100
+
+#     if units > 0:
+#         amount += units * 3
 
 #     return amount
 
@@ -73,30 +77,30 @@
 
 # def reverse_number(n):
 #     reversed_num = 0
-#     while (n > 0):
-#         last_digit = n % 10
-#         reversed_num = reversed_num * 10 + last_digit
-#         n = n // 10
-#     return reversed_num
+#     if (n > 0):
+#         while (n > 0):
+#             last_digit = n % 10
+#             reversed_num = reversed_num * 10 + last_digit
+#             n = n // 10
+#         return reversed_num
 
 
 # reversed_num_result = reverse_number(num)
 
 
 # def check_palindrome(n, reversed_num):
-#     result = True
-#     if (n == reversed_num):
-#         result = True
+#     if n > 0:
+#         if (n == reversed_num):
+#             print("This number is a palindrome")
+#         else:
+#             print("It is not a palindrome")
+
 #     else:
-#         result = False
-#     return result
+#         print("Cant check negative numbers")
 
 
 # palindrome_result = check_palindrome(num, reversed_num_result)
-# if (palindrome_result == True):
-#     print("This number is a palindrome")
-# else:
-#     print("It is not a palindrome")
+
 
 # Q6. Prime number range
 # num1 = int(input("Enter a number 1: "))
@@ -104,9 +108,12 @@
 
 
 # def check_prime_num_range(n1, n2):
+#     if n1 > n2:
+#         n1, n2 = n2, n1
+#         print(f"Swapped range to check from {n1} to {n2}:\n")
 #     for i in range(n1, n2+1):
 #         if (i <= 1):
-#             print(f"{i} is not a Palindrome")
+#             print(f"{i} is not a Prime Number")
 #             continue
 
 #         is_prime = True
@@ -122,16 +129,17 @@
 
 
 # check_prime_num_range(num1, num2)
-
 # Q7. Armstrong number checker
 # num = input("Enter a number: ")
-# len_of_num = len(num)
 
 
 # def check_armstrong_num(n):
+#     num_str = str(n)
+#     len_of_num = len(num)
 #     result = 0
-#     for i in n:
+#     for i in num_str:
 #         result += int(i) ** len_of_num
+
 #     is_armstrong = False
 #     if (result == int(num)):
 #         is_armstrong = True
