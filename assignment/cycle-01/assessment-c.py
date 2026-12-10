@@ -77,7 +77,7 @@
 
 # def reverse_number(n):
 #     reversed_num = 0
-#     if (n > 0):
+#     if (n >= 0):
 #         while (n > 0):
 #             last_digit = n % 10
 #             reversed_num = reversed_num * 10 + last_digit
@@ -89,7 +89,7 @@
 
 
 # def check_palindrome(n, reversed_num):
-#     if n > 0:
+#     if n >= 0:
 #         if (n == reversed_num):
 #             print("This number is a palindrome")
 #         else:
@@ -135,13 +135,13 @@
 
 # def check_armstrong_num(n):
 #     num_str = str(n)
-#     len_of_num = len(num)
+#     len_of_num = len(num_str)
 #     result = 0
 #     for i in num_str:
 #         result += int(i) ** len_of_num
 
 #     is_armstrong = False
-#     if (result == int(num)):
+#     if (result == int(num_str)):
 #         is_armstrong = True
 #     return is_armstrong
 
@@ -177,7 +177,11 @@
 #     print("3. Check Balance")
 #     print("4. Exit")
 
-#     choice = int(input("Enter a choice(options 1 - 4): "))
+#     try:
+#         choice = int(input("Enter a choice(options 1 - 4): "))
+#     except ValueError:
+#         print("Invalid input! Please enter a number.")
+#         continue
 
 #     if (choice == 1):
 #         amount = int(input("Enter an amount: "))
